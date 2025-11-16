@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <!---HEADER BAR-->
+    <header class="headerbar">
+     <h1 class="myname">M Furqan</h1>
+     <div class="menu-icon">
+        <i class="fa-solid fa-bars" onclick="openmenu()" ></i>
+     </div>
+        <ul class="pageallcontent" id="menu">
+          <li><i  id="xmark" class="fa-solid fa-xmark" onclick="closemenu()" ></i></li>
+          <li><a href="#projectsection" class="allcontent">Project</a></li>
+          <li><a href="#allexperience" class="allcontent">Experience</a></li>
+          <li><a href="#alleducation" class="allcontent">Education</a></li>
+        </ul>
+    </header>
+
+
+
+        <!--javascript for menu button-->    
+        
+   <script>
+
+   const allmenu = document.getElementById("menu")
+
+   function openmenu(){
+    allmenu.classList.add("show")
+   }
+   function closemenu(){
+    allmenu.classList.remove("show")
+   }
+
+
+
+    
+       //let menuList = document.getElementById("menu")
+        //menuList.style.maxHeight = "0px";
+
+        //function toggleMenu(){
+        //    if(menuList.style.maxHeight == "0px")
+          //  {
+            //    menuList.style.maxHeight = "300px";
+        //    //}
+          //  else{
+            //    menuList.style.maxHeight = "0px";
+            //}
+         //}
+    </script>
+
+
+
+
+
+
+    <!---PERSONAL INFO DIV-->
+    <div class="personalinfodiv">
+        <img class="profileimg" src="furqan.jpg">
+        <h1 class="name">Muhammd Furqan</h1>
+        <p class="title">ML Eengineer & Researcher</p>
+        <p class="location">Based in Lahore, Pakistan</p>
+        <div class="allsocialhandel">
+            <a href="https://github.com/MainFurqan" target="_parent" rel="noopener noreferrer" ><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/muhammad-furqan-3047662a1/"  target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+            <a><i class="fa-brands fa-square-instagram"></i></a>
+        </div>
+        <div class="allabout">
+            <p class="about">ABOUT</p>
+            <p class="aboutinfo">
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+            </p>
+        </div>
+        <div class="allskill">
+            <p class="skill">SKILLS</p>
+               <button >Machine Learning</button>
+               <button >Generative AI</button>
+               <button >Computer Vision</button>
+               <button >RAG</button>
+               <button >NLP</button>
+        </div>
+    </div>
+               <!--PROJECT SECTION-->
+    <div id="projectsection">
+        <p class="project">PROJECT</p>
+                <!--ALL PROJECT IN ONE DIV-->
+     <div class="allprojectinonediv">
+                <!--PROJECT 1-->
+        <div class="project1">
+            <p class="projecttitle">Social Score Calculator</p>
+           <img  class="projectimg" src="projectimg5.png">
+           <p class="projectlink">PROJECT    LINK</p>
+           <button class="projectlinkbutton">
+               <a class="projectgithublink"><i class="fa-brands fa-github"></i>GitHub
+               <i class="fa-solid fa-arrow-right"></i></a>
+           </button>
+           <div class="allskillproject1">
+            <p class="skillused">SKILLS</p>
+               <button >Machine Learning</button>
+               <button >Generative AI</button>
+               <button >Computer Vision</button>
+               <button >RAG</button>
+               <button >NLP</button>
+           </div>
+           <div class="allaboutproject1">
+             <p class="aboutthisproject1">ABOUT THIS PROJECT</p>
+               <p class="aboutinfoproject1">
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+               </p>
+           </div>   
+        </div>
+                      <!--PROJECT 2-->
+        <div class="project1">
+            <p class="projecttitle">Social Score Calculator</p>
+           <img  class="projectimg" src="projectimg2.png">
+           <p class="projectlink">PROJECT    LINK</p>
+           <button class="projectlinkbutton">
+               <a class="projectgithublink"><i class="fa-brands fa-github"></i>GitHub
+               <i class="fa-solid fa-arrow-right"></i></a>
+           </button>
+           <div class="allskillproject1">
+            <p class="skillused">SKILLS</p>
+               <button >Machine Learning</button>
+               <button >Generative AI</button>
+               <button >Computer Vision</button>
+               <button >RAG</button>
+               <button >NLP</button>
+           </div>
+           <div class="allaboutproject1">
+             <p class="aboutthisproject1">ABOUT THIS PROJECT</p>
+               <p class="aboutinfoproject1">
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+               </p>
+           </div>   
+        </div>
+                      <!--PROJECT 3-->
+        <div class="project1">
+            <p class="projecttitle">Social Score Calculator</p>
+           <img  class="projectimg" src="projectimg3.png">
+           <p class="projectlink">PROJECT    LINK</p>
+           <button class="projectlinkbutton">
+               <a class="projectgithublink"><i class="fa-brands fa-github"></i>GitHub
+               <i class="fa-solid fa-arrow-right"></i></a>
+           </button>
+           <div class="allskillproject1">
+            <p class="skillused">SKILLS</p>
+               <button >Machine Learning</button>
+               <button >Generative AI</button>
+               <button >Computer Vision</button>
+               <button >RAG</button>
+               <button >NLP</button>
+           </div>
+           <div class="allaboutproject1">
+             <p class="aboutthisproject1">ABOUT THIS PROJECT</p>
+               <p class="aboutinfoproject1">
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+               </p>
+           </div>   
+        </div>
+                      <!--PROJECT 4-->
+        <div class="project1">
+            <p class="projecttitle">Social Score Calculator</p>
+           <img  class="projectimg" src="projectimg4.png">
+           <p class="projectlink">PROJECT    LINK</p>
+           <button class="projectlinkbutton">
+               <a class="projectgithublink"><i class="fa-brands fa-github"></i>GitHub
+               <i class="fa-solid fa-arrow-right"></i></a>
+           </button>
+           <div class="allskillproject1">
+            <p class="skillused">SKILLS</p>
+               <button >Machine Learning</button>
+               <button >Generative AI</button>
+               <button >Computer Vision</button>
+               <button >RAG</button>
+               <button >NLP</button>
+           </div>
+           <div class="allaboutproject1">
+             <p class="aboutthisproject1">ABOUT THIS PROJECT</p>
+               <p class="aboutinfoproject1">
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+               </p>
+           </div>   
+        </div>
+     </div>
+               <!--ALL EXPERIENCE-->
+     <div id="allexperience">
+         <p class="experience">EXPERIENCE</p>
+         <div class="allexperienceinonediv">
+            <div class="experience1">
+               <P class="date">2025-Present</P>
+               <p class="mlengineer">ML  Eegineer</p>
+               <p class="aboutexperience">
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency.
+               </p>
+               <button >Machine Learning</button>
+               <button >Generative AI</button>
+               <button >Computer Vision</button>
+               <button >RAG</button>
+               <button >NLP</button>
+            </div>
+            <div class="experience1">
+               <P class="date">jun 2023-oct 2024</P>
+               <p class="mlengineer">DL  Engineer & Researcher</p>
+               <p class="aboutexperience">
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency.
+               </p>
+               <button >Machine Learning</button>
+               <button >Generative AI</button>
+               <button >Computer Vision</button>
+               <button >RAG</button>
+               <button >NLP</button>
+            </div>
+         </div>   
+     </div>
+                  <!--ALL EDUCATION-->
+     <div id="alleducation">
+        <p class="education">EDUCATION</p>
+        <div class="alleducationdiv">
+            <p class="educationdate">jun2024-nov2025-Present</p>
+            <p class="educationtitle">BS Computer Science</p>
+            <p class="educationabout">
+                Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency.Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency. May Allah bless you with even more success.
+                  Great to hear, Sana! Your journey is a true example of hard work and consistency.
+            </p>
+        </div>
+     </div>
+    </div>
+</body>
+</html>

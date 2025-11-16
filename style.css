@@ -1,0 +1,509 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html{
+    scroll-padding-top: 80px;
+}
+body{
+    display: block;
+    background-color: #f2ecec;
+}
+.headerbar{
+    width: 100%;
+    /*border-bottom: 2px solid gray;*/
+    padding: 22px 15px 22px 15px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    background-color: white;
+    z-index: 999;
+}
+.myname{
+    font-size: 1.2rem;
+}
+.pageallcontent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+} 
+.allcontent{
+    font-size: 1rem;
+    text-decoration: none;
+    color: inherit;
+}
+.personalinfodiv{
+    /*border: 2px solid gray;*/
+    padding: 10px;
+    margin: 80px 10px 10px 10px;
+    border-radius: 10px;
+    background-color: white;
+}
+.profileimg{
+    border-radius: 50%;
+    width: 6rem;
+    height: 6rem;
+}
+.name{
+    font-size: 1rem;
+}
+.title{
+    font-size: 1rem;
+    margin-top: 10px;
+}
+.location{
+    font-size: 1rem;
+    opacity: 0.7;
+    margin-top: 10px;
+}
+.allsocialhandel{
+    /*border: 2px solid gray;*/
+    display: flex;
+    margin-top: 10px;
+}
+.allsocialhandel a{
+    color: inherit;
+}
+.allsocialhandel i{
+    font-size: 1.5rem;
+    margin-right: 40px;
+}
+.allabout{
+    /*border: 2px solid gray;*/
+    margin-top: 30px;
+}
+.about{
+    font-size: 1rem;
+    opacity: 0.7;
+}
+.aboutinfo{
+    margin-top: 10px;
+}
+.allskill{
+    /*border: 2px solid gray;*/
+    margin-top: 30px;
+}
+.skill{
+    font-size: 1rem;
+    opacity: 0.7;
+}
+.allskill button{
+    border: none;
+    background-color: rgba(136, 156, 255, 0.1);
+    border-radius: 5px;
+    margin: 10px 10px 0px 0px;
+    font-size: 1rem;
+    padding: 9px;
+    border-radius: 20px;
+    color: blue;
+}
+#projectsection{
+    /*border: 2px solid gray;*/
+    margin: 10px 10px 0px 10px;
+}
+.project{
+    font-size: 1rem;
+    opacity: 0.7;
+}
+.project1{
+    border-radius: 10px;
+    /*border: 2px solid gray;*/
+    margin-top: 10px;
+    background-color: white;
+    padding: 10px;
+}
+.projecttitle{
+    font-size: 1.5rem;
+}
+.projectimg{
+    border-radius: 10px;
+    width: 100%;
+    max-height: 130px;
+    margin-top: 10px;
+}
+.projectlink{
+    font-size: 1rem;
+    opacity: 0.7;
+    margin-top: 10px;
+}
+.projectlinkbutton{
+    border: none;
+    background-color: rgba(209, 205, 205,0.5);
+    border-radius: 12px;
+    padding: 5px;
+    margin-top: 10px;
+}
+.projectgithublink{
+    font-size: 1rem;
+}
+.projectgithublink i{
+    font-size: 1rem;
+}
+.allaboutproject1{
+    /*border: 2px solid gray;*/
+    margin-top: 30px;
+}
+.aboutthisproject1{
+    font-size: 1rem;
+    opacity: 0.7;
+}
+.aboutinfoproject1{
+    margin-top: 10px;
+}
+.allskillproject1{
+    /*border: 2px solid gray;*/
+    margin-top: 30px;
+}
+.skillused{
+    font-size: 1rem;
+    opacity: 0.7;
+}
+.allskillproject1 button{
+    border: none;
+    background-color: rgba(136, 156, 255, 0.1);
+    border-radius: 5px;
+    margin: 10px 10px 0px 0px;
+    font-size: 1rem;
+    padding: 9px;
+    border-radius: 20px;
+    color: blue;
+}
+#allexperience{
+    /*border: 2px solid gray;*/
+    margin-top: 30px;
+}
+.experience{
+    font-size: 1rem;
+    opacity: 0.7;
+}
+.allexperienceinonediv{
+    margin-top: 10px;
+    background-color: white;
+    border-radius: 10px;
+}
+.experience1{
+    padding: 10px;
+}
+.date{
+    opacity: 0.7;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+.mlengineer{
+    font-size: 1rem;
+    margin-top: 10px;
+}
+.aboutexperience{
+    font-size: 1rem;
+    opacity: 0.7;
+    margin-top: 10px;
+}
+.experience1 button{
+    border: none;
+    background-color: rgba(102, 135, 252, 0.2);
+    color: blue;
+    border-radius: 15px;
+    margin-top: 10px;
+    font-size: 1rem;
+    padding: 5px;
+}
+#alleducation{
+    margin-top: 20px;
+}
+.education{
+    opacity: 0.7;
+}
+.alleducationdiv{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.educationdate{
+    opacity: 0.7;
+    margin-top: 10px;
+}
+.educationtitle{
+    font-size: 1rem;
+    margin-top: 10px;
+}
+.educationabout{
+    opacity: 0.7;
+    margin-top: 10px;
+}
+
+
+.menu-icon{
+    display: none;
+}
+
+
+
+
+
+@media(max-width:480px){
+    .allsocialhandel{
+        display: block;
+    }
+    .pageallcontent {
+        position: absolute;
+        top: 0px;
+        right: -100%;
+        background-color: #e3e3e3;
+        flex-direction: column;
+        gap: 60px;
+        width: 230px;
+        transition: all 0.5s;
+        height: 100vh;
+        justify-content: normal;
+        align-items: normal;
+        list-style: none;
+    }
+    .pageallcontent.show{
+        right: 0px;
+    }
+    .menu-icon{
+        display: block;
+        font-size: 1rem;
+    }
+    .allcontent{
+        margin-left: 50px;
+        font-size: 1.3rem;
+    }
+    .menu-icon i{
+        font-size: 1.3rem;
+    }
+    #xmark{
+        margin: 10px 0px 0px 20px;
+        font-size: 1.7rem;
+    }
+}
+
+@media(min-width:481px) and (max-width:768px) {
+    .pageallcontent {
+        position: absolute;
+        top: 0px;
+        right: -100%;
+        background-color: #e3e3e3;
+        flex-direction: column;
+        gap: 60px;
+        width: 280px;
+        transition: all 0.5s;
+        height: 100vh;
+        justify-content: normal;
+        align-items: normal;
+        list-style: none;
+        
+    }
+    .pageallcontent.show{
+        right: 0px;
+    }
+    .menu-icon{
+        display: block;
+    }
+    .allcontent{
+        margin-left: 50px;
+        font-size: 1.3rem;
+    }
+    #xmark{
+        margin: 10px 0px 0px 20px;
+        font-size: 1.7rem;
+    }
+    .menu-icon i{
+        font-size: 1.8rem;
+    }
+
+    .headerbar{
+        padding: 22px 15px 22px 15px;
+    }
+    .myname{
+      font-size: 1.7rem;
+    }
+    .personalinfodiv{
+        margin: 90px 10px 10px 10px;
+    }
+    .profileimg{
+        width: 12rem;
+        height: 12rem;
+    }
+    .name {
+        font-size: 1.5rem;
+    }
+    .title{
+        font-size: 1.4rem;
+     }
+     .location{
+        font-size: 1.5rem;
+     }
+     .allsocialhandel i {
+        font-size: 2rem;
+        margin-right: 65px;
+    }
+    .about {
+       font-size: 2rem;
+    }
+    .aboutinfo {
+       font-size: 1.5rem;
+    }
+    .skill{
+       font-size: 2rem;
+    }
+    .allskill button{
+        font-size: 1.8rem;
+    }
+    .project {
+       font-size: 2rem;
+       opacity: 0.7;
+    }
+    .projecttitle {
+       font-size: 2.2rem;
+    }
+    .projectlink{
+        font-size: 1.3rem;
+    }
+    .projectgithublink{
+        font-size: 1.5rem;
+    }
+    .projectgithublink i{
+        font-size: 1.5rem;
+    }   
+}
+@media(min-width:769px) and (max-width:1024px) {
+    #xmark{
+        display: none;
+    }
+    .myname{
+      font-size: 2.4rem;
+    }
+    .pageallcontent{
+      gap: 35px;
+      list-style: none;
+
+        
+    }
+    .allcontent{
+        font-size: 2.3rem;
+    }
+    body{
+        display: flex;
+        gap: 10px;
+    }
+    #projectsection{
+        margin: 100px 10px 10px 470px;
+    }
+    .personalinfodiv{
+        margin: 100px 10px 10px 10px;
+        height: 480px;
+        position: fixed;
+        top: 0px;
+        width: 425px;
+    }
+    .name {
+       font-size: 0.8rem;
+    }
+    .title {
+       font-size: 0.7rem;
+    }
+    .location {
+       font-size: 0.7rem;
+    }
+    .allsocialhandel i {
+       font-size: 1rem;
+       margin-right: 30px;
+    }
+    .allabout {
+       margin-top: 20px;
+    }
+    .about {
+       font-size: 0.8rem;
+    }
+    .aboutinfo {
+       font-size: 0.8rem;
+    }
+    .allskill {
+       margin-top: 20px;
+    }
+    .skill {
+       font-size: 0.8rem;
+    }
+    .allskill button{
+        font-size: 0.8rem;
+    }
+
+ }
+@media(min-width:1025px) {
+    #xmark{
+        display: none;
+    }
+    .headerbar{
+        padding: 22px 70px 22px 70px;
+    }
+    .myname{
+      font-size: 1.7rem;
+    }
+    .pageallcontent{
+      gap: 100px;
+      list-style: none;
+    }
+    .allcontent{
+        font-size: 1.5rem;
+    }
+    .profileimg{
+        width: 6rem;
+        height: 6rem;
+    }
+    body{
+        display: flex;
+    }
+    .personalinfodiv{
+        margin: 85px 10px 10px 10px;
+        height: 490px;
+        position: fixed;
+        top: 0px;
+        width: 335px;
+    }
+    .name {
+       font-size: 0.8rem;
+    }
+    .title {
+       font-size: 0.7rem;
+    }
+    .location {
+       font-size: 0.7rem;
+    }
+    .allsocialhandel i {
+       font-size: 1rem;
+       margin-right: 30px;
+    }
+    .allabout {
+       margin-top: 20px;
+    }
+    .about {
+       font-size: 0.8rem;
+    }
+    .aboutinfo {
+       font-size: 0.8rem;
+    }
+    .allskill {
+       margin-top: 20px;
+    }
+    .skill {
+       font-size: 0.8rem;
+    }
+    .allskill button{
+        font-size: 0.8rem;
+    }
+    #projectsection{
+        margin: 85px 10px 10px 360px;
+    }
+    .allprojectinonediv{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+}
+
+
